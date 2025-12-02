@@ -1,0 +1,12 @@
+.input-group select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.input-group select:focus {
+  outline: none;
+  border-color: #4e8cff;
+  box-shadow: 0 0 4px #4e8cff;
+}
